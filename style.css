@@ -591,37 +591,35 @@ body {
    10. RESPONSIVE BREAKPOINTS
   */
  @media (max-width: 768px) {
+  html,
+  body {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+
   .site-header {
     flex-direction: column;
     align-items: stretch;
+    width: 100%;
+    max-width: 100vw;
     padding: 10px 14px;
     gap: 8px;
   }
 
-  .brand-link {
-    gap: 10px;
-  }
-
-  .brand-logo-icon {
-    width: 36px;
-    height: 36px;
-  }
-
-  .brand-text .logo {
-    font-size: 1.25rem;
+  .brand-link,
+  .nav-menu {
+    min-width: 0;
+    max-width: 100%;
   }
 
   .nav-menu {
+    display: flex;
+    flex-direction: row;
     flex-wrap: nowrap;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-    padding-bottom: 2px;
     gap: 6px;
-  }
-
-  .nav-menu::-webkit-scrollbar {
-    display: none;
+    padding-bottom: 4px;
   }
 
   .nav-btn {
@@ -629,13 +627,5 @@ body {
     white-space: nowrap;
     padding: 6px 12px;
     font-size: 0.78rem;
-  }
-
-  .content-area {
-    padding: 20px 16px 36px 16px;
-  }
-
-  .quiz-options {
-    grid-template-columns: 1fr;
   }
 }
