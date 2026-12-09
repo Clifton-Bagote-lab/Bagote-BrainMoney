@@ -11,7 +11,7 @@
 
 - **Name:** [Bagote, Clifton]
 - **Course & Section:** [HUMCOM1 - Section IDA1]
-- **Root Folder Name:** [Activity Number, Bagote-BrainMoney]
+- **Root Folder Name:** [Bagote-BrainMoney]
 - **Date of Week 1 Check:** [November 30, 2026]
 - **No-Switch Policy:** [/] I understand that my theme is LOCKED after the Week 1 check and I cannot change it later.
 
