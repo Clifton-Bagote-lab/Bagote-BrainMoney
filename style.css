@@ -628,4 +628,36 @@ body {
     padding: 6px 12px;
     font-size: 0.78rem;
   }
+
+  .content-area,
+  .split-media-layout,
+  .right-content-stack,
+  .grid-2,
+  .grid-3,
+  .statements-grid,
+  .video-grid {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .content-area > *,
+  .grid-2 > *,
+  .grid-3 > *,
+  .statements-grid > *,
+  .video-grid > * {
+    min-width: 0;
+  }
+
+  .banner-card,
+  .info-card,
+  .feature-card,
+  .statement-card,
+  .video-card,
+  .quiz-item {
+    padding: 18px 16px;
+  }
+
+  .main-title {
+    font-size: 1.45rem;
+  }
 }
