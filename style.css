@@ -1,6 +1,6 @@
-/* ==========================================================================
+/* 
    01. GLOBAL RESET & THEME VARIABLES
-   ========================================================================== */
+   */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -35,9 +35,9 @@ body {
   flex-direction: column;
 }
 
-/* ==========================================================================
+/*
    02. FULL-WIDTH HEADER & TOP NAVIGATION BAR
-   ========================================================================== */
+  */
 .site-header {
   width: 100%;
   background-color: var(--dark-bg);
@@ -120,9 +120,9 @@ body {
   box-shadow: 0 0 12px rgba(242, 104, 53, 0.45);
 }
 
-/* ==========================================================================
+/* 
    03. MAIN WORKSPACE & CONSISTENT SPACING
-   ========================================================================== */
+  */
 .content-area {
   flex: 1;
   width: 100%;
@@ -194,9 +194,9 @@ body {
   color: var(--accent-orange);
 }
 
-/* ==========================================================================
+/*
    04. SPLIT LAYOUT: VIDEO ON LEFT, CONTENT ON RIGHT
-   ========================================================================== */
+  */
 .split-media-layout {
   display: grid;
   grid-template-columns: 380px 1fr;
@@ -256,9 +256,9 @@ body {
   gap: 24px;
 }
 
-/* ==========================================================================
+/*
    05. THEME-MATCHED IMAGES (UNIFIED PALETTE STYLING)
-   ========================================================================== */
+  */
 .themed-img-box {
   position: relative;
   width: 100%;
@@ -310,9 +310,9 @@ body {
   display: block;
 }
 
-/* ==========================================================================
+/*
    06. GRIDS, CARDS, BADGES & EXTERNAL LINKS
-   ========================================================================== */
+  */
 .grid-2 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -416,9 +416,9 @@ body {
   background-color: var(--accent-orange);
 }
 
-/* ==========================================================================
+/*
    07. VIDEO MODULES (LEARN.HTML), TABLES & PROGRESS BARS
-   ========================================================================== */
+  */
 .video-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -494,9 +494,9 @@ body {
   background-color: var(--accent-green);
 }
 
-/* ==========================================================================
+/*
    08. QUIZ CARDS
-   ========================================================================== */
+  */
 .quiz-item {
   background-color: var(--card-bg);
   padding: 24px 28px;
@@ -534,9 +534,9 @@ body {
   font-weight: 600;
 }
 
-/* ==========================================================================
+/*
    09. CLEAR FULL-WIDTH FOOTER WITH COPYRIGHT
-   ========================================================================== */
+  */
 .site-footer {
   width: 100%;
   background-color: var(--dark-bg);
@@ -587,24 +587,31 @@ body {
   color: #a9c2b5;
 }
 
-/* ==========================================================================
+/*
    10. RESPONSIVE BREAKPOINTS
-   ========================================================================== */
-@media (max-width: 1024px) {
-  .split-media-layout {
-    grid-template-columns: 1fr;
+  */
+  .navbar,
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.75rem 1rem;
   }
-  .presenter-video-card {
-    position: static;
+
+  .nav-links {
+    gap: 0.375rem;
   }
-  .presenter-video-frame {
-    aspect-ratio: 16 / 9;
-  }
-  .grid-3,
-  .statements-grid,
-  .video-grid,
-  .grid-2 {
-    grid-template-columns: 1fr;
+
+  .nav-links a {
+    font-size: 0.875rem;
+    padding: 0.375rem 0.75rem;
   }
 }
 
