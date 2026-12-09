@@ -123,9 +123,9 @@ The real problem my website whant to solve is the financial literacy among filip
 *Write as if another student must continue your work tomorrow.*
 
 - **What is finished:** [The website is fine and overall navigation is working correctly.]
-- **What is not finished yet:** [Some videos is not working despite the network path is correct and the mobile view is not fixed yet.]
+- **What is not finished yet:** [Some videos is not working despite the network path is correct and the mobile view is not fixed yet. Also, the quiz page is not working properly yet because you can't click the choices]
 - **Known problems or bugs:** [Some videos not showing despite the network path is correct, the name is correct, and the code is correct. The content in the mobile view is not fully seen and the text is overlaping with the card. Also, the content in most of the pages is not seen and locked in portrairt mode but in lanscape it's fine the header tho is to big.]
-- **Next steps:** [Fix the videos first then slowly fixing the mobile preview of the website and also check in other devises if the website is working correctly.]
+- **Next steps:** [Fix the videos first and fix the qiuz page then slowly fixing the mobile preview of the website also check in other devises if the website if it is working correctly.]
 
 ---
 
