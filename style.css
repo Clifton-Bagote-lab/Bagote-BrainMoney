@@ -616,13 +616,15 @@ body {
 }
 
 @media (max-width: 768px) {
-  .site-header {
-    padding: 14px 18px;
+  .nav-links.compact-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    width: 100%;
+    padding-bottom: 0.25rem;
   }
-  .content-area {
-    padding: 20px 16px 36px 16px;
-  }
-  .quiz-options {
-    grid-template-columns: 1fr;
+
+  .nav-links.compact-row a {
+    flex: 0 0 auto;
+    white-space: nowrap;
   }
 }
