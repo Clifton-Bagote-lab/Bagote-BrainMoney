@@ -65,12 +65,12 @@ summary:focus-visible {
   width: 100%;
   background-color: var(--dark-bg);
   color: var(--text-light);
-  padding: 12px 24px;
+  padding: 10px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: nowrap;
-  gap: 12px;
+  gap: 16px;
   position: sticky;
   top: 0;
   z-index: 100;
@@ -81,15 +81,15 @@ summary:focus-visible {
 .brand-link {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   text-decoration: none;
   color: var(--text-light);
   flex-shrink: 0;
 }
 
 .brand-logo-icon {
-  width: 44px;
-  height: 44px;
+  width: 40px;
+  height: 40px;
   background: linear-gradient(135deg, var(--accent-orange), #f26835);
   border-radius: 12px;
   display: flex;
@@ -100,34 +100,46 @@ summary:focus-visible {
 }
 
 .brand-text .logo {
-  font-size: 1.55rem;
+  font-size: 1.35rem;
   font-weight: 800;
   line-height: 1.1;
   letter-spacing: -0.5px;
+  white-space: nowrap;
 }
 
 .brand-text .tagline {
-  font-size: 0.875rem;
+  font-size: 0.78rem;
   font-weight: 600;
   color: #cbe7d7;
+  white-space: nowrap;
 }
 
 .nav-menu {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   justify-content: flex-end;
-  gap: 8px;
+  gap: 6px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none; /* Firefox */
+}
+
+.nav-menu::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
 }
 
 .nav-btn {
+  flex: 0 0 auto;
+  white-space: nowrap;
   background-color: var(--dark-pill);
   color: var(--text-light);
   text-decoration: none;
-  padding: 8px 14px;
+  padding: 7px 11px;
   border-radius: 50px;
-  font-size: 0.875rem;
+  font-size: 0.8125rem;
   font-weight: 600;
+  line-height: 1.2;
   border: 1.5px solid rgba(255, 255, 255, 0.12);
   transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
