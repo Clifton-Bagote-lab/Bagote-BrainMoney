@@ -142,4 +142,21 @@ The real problem my website whant to solve is the financial literacy among filip
 GoHenry. (n.d.). Spending choices: Needs vs. wants and how to prioritise. YouTube. https://youtu.be/OKSSzmc6x1U
 Pinay Investor. (n.d.). Budgeting for beginners: Paano mag-budget ng pera. YouTube. https://youtu.be/GjsbWYchK7w
 Chinkee Tan. (n.d.). Iponaryo tips: 7 practical tips to save up for emergency fund. YouTube. https://youtu.be/z_1-ZXyhnlU
-Celoso, G. (n.d.). Talo ang pera mo sa inflation?! Here's where Filipinos should invest. YouTube. https://youtu.be/eAJvawCsKpo]
+Celoso, G. (n.d.). Talo ang pera mo sa inflation?! Here's where Filipinos should invest. YouTube. https://youtu.be/eAJvawCsKpo
+Instructions on how to save money and make savings piggy bank surrounded by financial advice cutting unnecessary expenses planning budgets and building emergency savings strategies for saving [Photograph]. (n.d.). Vecteezy. http://vecteezy.com/photo/66636053-instructions-on-how-to-save-money-and-make-savings-piggy-bank-surrounded-by-financial-advice-cutting-unnecessary-expenses-planning-budgets-and-building-emergency-savings-strategies-for-saving
+Long-term savings piggy bank with cash, calculator, and notebooks [Photograph]. (n.d.). [Image Source / Website] https://www.pnbmetlife.com/articles/savings/5-important-things-to-consider-when-investing-in-a-long-term-savings-plan.html
+Overhead view of hands brainstorming around a light bulb and "Learn" sketch [Illustration]. (n.d.). [Image Source / Website] https://www.greatplacetowork.com/resources/blog/new-year-new-things-to-learn-dare-yourself
+Piggy bank wrapped in holiday lights [Photograph]. (n.d.). [Image Source / Website] https://www.sunlife.com.ph/en/life-goals/grow-your-money/money-management-tips-to-spend-your-christmas-bonus-wisely/
+Reusable water bottle versus disposable plastic bottles graphic [Graphic]. (n.d.). [Image Source / Website] https://splashbelize.com/small-choices-big-impact-we-can-all-help-protect-our-environment/
+[Video title] [Video]. (n.d.). Facebook Watch. https://www.facebook.com/watch/?v=704025693898658
+Woman using smartphone at desk with piggy bank and laptop [Photograph]. (n.d.). [Image Source / Website] https://www.mindanaotimes.com.ph/tag/low-risk-investments/
+Carl, V. O. (n.d.). The 48 laws of money: Master the secret to wealth and financial freedom (48 laws of living – psychology of money). [Publisher Name]. https://www.amazon.com/dp/1965849121?lv=shuf&channelId=500&plpRedirect=mhFallback
+Community West Credit Union. (2024, September 4). Your ultimate guide to holiday budgeting [Blog post]. https://www.communitywestcu.org/guide-to-holiday-spending/
+designer491. (2018, August 27). Longterm savings written on a piggy bank (Stock photo ID 1025427002) [Photograph]. iStock. https://www.istockphoto.com/photo/long-term-savings-written-on-a-piggy-bank-gm1025427002-275076289
+Henricks, M. (2026, September 24). Thrift savings plans vs. 401(k) plans. SmartAsset. https://smartasset.com/retirement/thrift-savings-plan-vs-401k
+Internal Audit Service, De La Salle University – Dasmariñas. (n.d.). Track every peso! [Graphic]. [Source URL]
+Magnuson, L. (2018, September 23). Do you know about the 48-hour rule? SalesPop. https://salespop.net/sales-professionals/do-you-know-about-the-48-hour-rule/
+Rawpixel.com. (2016, February 5). Learn learning education knowledge wisdom studying concept [Photograph]. Shutterstock. https://www.shutterstock.com/image-photo/learn-learning-education-knowledge-wisdom-studying-372270265
+Texas Tech University Personal Financial Planning Department. (2015). Test your money IQ. The Dallas Morning News. https://interactives.dallasnews.com/2015/moneyIQquiz/
+trifonsonbroad. (n.d.). Warning: Please be aware there are always scammers online [Post]. Facebook. https://www.facebook.com/trifonsonbroad/posts/warning-please-be-aware-there-are-always-scammers-online-our-business-page-gets/1612269030918363/
+Vista Residences. (2023, April 2). How to build your emergency funds this 2023 [Blog post]. https://www.vistaresidences.com.ph/blog/the-ultimate-guide-to-building-your-emergency-funds]
