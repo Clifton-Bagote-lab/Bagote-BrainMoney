@@ -73,40 +73,14 @@ The real problem my website whant to solve is the financial literacy among filip
 ```plaintext
 [   Bagote-BrainMoney]/
 ├── Clifton-Bagote-lab		
+├──css
+├──docs
+├──images
+├──media
+├──pages
 ├──.gitattributes
-├──Budgeting for Beginners_ Paano Mag Budget ng Pera.mp4
-├──HANDOFF.md
-├──Iponaryo Tips_ 7 Practical Tips To Save Up For Emergency Fund.mp4
-├──Spending choices_ needs vs. wants and how to prioritise.mp4
-├──TALO ANG PERA MO SA INFLATION_! Here's Where Filipinos Should Invest.mp4
-├──about.html
-├──about1.mp4
-├──background about.JPG
-├──beware.jpg
-├──budget.html
-├──budget1.mp4
-├──debt management.mp4
-├──debt.html
-├──emergency fund.jpg
-├──expense tracker.mp4
-├──expense.html
-├──home.html
-├──hour rule.jpg
-├──law.jpg
-├──learn.JPG
-├──learn.html
-├──long term.jpg
-├──money tracking.webp
-├──quiz.html
-├──reusable water.jpg
-├──save first.jpg
-├──savings.html
-├──separate.webp
-├──style.css
-├──test.jpg
-├──tips.html
-├──track peso.jpg
-├──upgrade.webp
+├──README.md
+├──index.html
 ```
 
 ---
