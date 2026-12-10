@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BrainMoney - Savings Tracker</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
   <header class="site-header">
-    <a href="home.html" class="brand-link">
+    <a href="../index.html" class="brand-link">
       <div class="brand-logo-icon" aria-hidden="true">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="9"></circle>
@@ -22,22 +22,22 @@
         <p class="tagline">Think Smart. Spend Wisely. Save Better.</p>
       </div>
     </a>
-    <nav class="nav-menu">
-      <a href="index.html" class="nav-btn">Home</a>
+    <nav class="nav-menu" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-btn">Home</a>
       <a href="about.html" class="nav-btn">About Us</a>
       <a href="budget.html" class="nav-btn">Budget Planner</a>
       <a href="expense.html" class="nav-btn">Expense Tracker</a>
       <a href="learn.html" class="nav-btn">Learn Finance</a>
-      <a href="savings.html" class="nav-btn active">Savings Tracker</a>
+      <a href="savings.html" class="nav-btn active" aria-current="page">Savings Tracker</a>
       <a href="debt.html" class="nav-btn">Debt Management</a>
       <a href="tips.html" class="nav-btn">Financial Tips</a>
       <a href="quiz.html" class="nav-btn">Financial Quiz</a>
     </nav>
   </header>
 
-  <main class="content-area">
+  <main id="top-workspace" class="content-area">
     <section class="banner-card">
-      <p class="subhead">Page Purpose: Visual Goal Tracking &amp; Emergency Fund Milestones</p>
+      <p class="subhead">Page Purpose: Visual Goal Tracking & Emergency Fund Milestones</p>
       <h2 class="main-title">Savings Tracker</h2>
       <p class="quote">"Do not save what is left after spending, but spend what is left after saving."</p>
       <p class="author">- Warren Buffett</p>
@@ -48,37 +48,59 @@
     </section>
 
     <section class="grid-3">
-      <div class="feature-card">
+      <article class="feature-card">
         <div class="themed-img-box">
-          <img src="emergency fund.jpg" alt="Emergency fund jar and savings">
+          <img src="../images/emergency-fund.jpg" alt="Savings container representing a starter emergency fund">
         </div>
         <span class="badge orange">Goal 1 — Short-Term</span>
         <h3>Starter Emergency Fund</h3>
         <p>Target: <strong>₱5,000</strong> (₱3,500 saved)</p>
-        <div class="progress-track"><div class="progress-fill" style="width: 70%;"></div></div>
+        <div class="progress-track"><div class="progress-fill progress-70"></div></div>
         <p>70% complete — Save ₱250/week to finish in 6 weeks.</p>
-      </div>
+      </article>
 
-      <div class="feature-card">
+      <article class="feature-card">
         <div class="themed-img-box">
-          <img src="upgrade.webp" alt="Laptop for school and work">
+          <img src="../images/upgrade.webp" alt="Laptop setup representing a study and work gear savings goal">
         </div>
         <span class="badge orange">Goal 2 — Academic / Work</span>
         <h3>Laptop / Gear Upgrade</h3>
         <p>Target: <strong>₱20,000</strong> (₱8,000 saved)</p>
-        <div class="progress-track"><div class="progress-fill green" style="width: 40%;"></div></div>
+        <div class="progress-track"><div class="progress-fill green progress-40"></div></div>
         <p>40% complete — Keep setting aside 20% of every payout.</p>
-      </div>
+      </article>
 
-      <div class="feature-card">
+      <article class="feature-card">
         <div class="themed-img-box">
-          <img src="long term.jpg" alt="Long-term financial safety net">
+          <img src="../images/long-term.jpg" alt="Planned long-term savings reserve for multi-month stability">
         </div>
         <span class="badge orange">Goal 3 — Long-Term</span>
         <h3>3-Month Safety Net</h3>
         <p>Target: <strong>₱30,000</strong> (₱6,000 saved)</p>
-        <div class="progress-track"><div class="progress-fill green" style="width: 20%;"></div></div>
-        <p>20% complete — Store in a separate high-interest bank account.</p>
+        <div class="progress-track"><div class="progress-fill green progress-20"></div></div>
+        <p>20% complete — Store in a separate bank or savings account.</p>
+      </article>
+    </section>
+
+    <section id="help-faq" class="feature-card">
+      <span class="badge orange">Help & FAQ</span>
+      <h2>Frequently Asked Questions & Support</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Should I save for a gadget upgrade before building an emergency fund?</summary>
+          <p>Starting a small emergency cushion first helps ensure unexpected expenses do not force you to spend your goal money.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where should I keep my savings?</summary>
+          <p>Separate your savings from daily spending cash so you are less likely to spend it impulsively.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How can I plan my weekly or monthly contribution?</summary>
+          <p>Use the <a href="budget.html">Budget Planner</a> to set aside a consistent percentage whenever you receive funds.</p>
+        </details>
+      </div>
+      <div class="faq-contact-box">
+        <strong>Text & Email Support:</strong> Email <strong>brainmoney.support@example.edu.ph</strong> or text/SMS <strong>+63 900 000 0000</strong>.
       </div>
     </section>
   </main>
@@ -87,13 +109,14 @@
     <div class="footer-inner">
       <div class="footer-brand">Brain<span>Money</span> — Financial Literacy Hub</div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
+        <a href="../index.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="budget.html">Budget Planner</a>
         <a href="learn.html">Learn Finance</a>
         <a href="quiz.html">Quiz</a>
+        <a href="#help-faq">Help & FAQ</a>
       </div>
-      <p class="footer-copy">&copy; 2026 BrainMoney. All rights reserved.</p>
+      <p class="footer-copy">© 2026 BrainMoney. All rights reserved.</p>
     </div>
   </footer>
 </body>

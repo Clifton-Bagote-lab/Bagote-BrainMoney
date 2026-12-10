@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BrainMoney - Learn Finance</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
   <header class="site-header">
-    <a href="home.html" class="brand-link">
+    <a href="../index.html" class="brand-link">
       <div class="brand-logo-icon" aria-hidden="true">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="9"></circle>
@@ -22,12 +22,12 @@
         <p class="tagline">Think Smart. Spend Wisely. Save Better.</p>
       </div>
     </a>
-    <nav class="nav-menu">
-      <a href="index.html" class="nav-btn">Home</a>
+    <nav class="nav-menu" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-btn">Home</a>
       <a href="about.html" class="nav-btn">About Us</a>
       <a href="budget.html" class="nav-btn">Budget Planner</a>
       <a href="expense.html" class="nav-btn">Expense Tracker</a>
-      <a href="learn.html" class="nav-btn active">Learn Finance</a>
+      <a href="learn.html" class="nav-btn active" aria-current="page">Learn Finance</a>
       <a href="savings.html" class="nav-btn">Savings Tracker</a>
       <a href="debt.html" class="nav-btn">Debt Management</a>
       <a href="tips.html" class="nav-btn">Financial Tips</a>
@@ -35,9 +35,9 @@
     </nav>
   </header>
 
-  <main class="content-area">
+  <main id="top-workspace" class="content-area">
     <section class="banner-card">
-      <p class="subhead">Page Purpose: Video Lessons &amp; Core Financial Concepts</p>
+      <p class="subhead">Page Purpose: Video Lessons & Core Financial Concepts</p>
       <h2 class="main-title">Learn Finance</h2>
       <p class="quote">"The more you learn, the more you earn."</p>
       <p class="author">- Warren Buffett</p>
@@ -45,7 +45,7 @@
 
     <section class="info-card">
       <p>
-        Watch all four core modules below to master budgeting, saving, and investing, then test your score in the <a href="quiz.html">Financial Quiz</a>.
+        Watch all four core modules below to master budgeting, saving, and inflation, then test your score in the <a href="quiz.html">Financial Quiz</a>.
       </p>
     </section>
 
@@ -53,7 +53,7 @@
       <article class="video-card">
         <span class="badge orange">Module 01</span>
         <div class="video-wrapper">
-          <video controls src="Spending choices_ needs vs. wants and how to prioritise.mp4"></video>
+          <video controls preload="metadata" src="../media/spending-choices-needs-vs-wants.mp4"></video>
         </div>
         <h3>1. Needs vs. Wants</h3>
         <p>Learn how to separate essential daily expenses from impulse purchases before your allowance or salary runs out.</p>
@@ -62,7 +62,7 @@
       <article class="video-card">
         <span class="badge orange">Module 02</span>
         <div class="video-wrapper">
-          <video controls src="Budgeting for Beginners_ Paano Mag Budget ng Pera.mp4"></video>
+          <video controls preload="metadata" src="../media/budgeting-for-beginners.mp4"></video>
         </div>
         <h3>2. Budgeting Basics</h3>
         <p>A step-by-step walkthrough on dividing your income into essentials, savings, and personal spending.</p>
@@ -71,31 +71,53 @@
       <article class="video-card">
         <span class="badge">Module 03</span>
         <div class="video-wrapper">
-          <video controls src="Iponaryo Tips_ 7 Practical Tips To Save Up For Emergency Fund.mp4"></video>
+          <video controls preload="metadata" src="../media/iponaryo-emergency-fund.mp4"></video>
         </div>
-        <h3>3. Saving &amp; Emergency Funds</h3>
+        <h3>3. Saving & Emergency Funds</h3>
         <p>Discover why paying yourself first matters and how small regular deposits protect you during emergencies.</p>
       </article>
 
       <article class="video-card">
         <span class="badge">Module 04</span>
         <div class="video-wrapper">
-          <video controls src="TALO ANG PERA MO SA INFLATION_! Here's Where Filipinos Should Invest.mp4"></video>
+          <video controls preload="metadata" src="../media/inflation-where-filipinos-invest.mp4"></video>
         </div>
-        <h3>4. Inflation, Interest &amp; Investing</h3>
-        <p>Understand how inflation reduces cash value over time and how compound interest grows long-term wealth.</p>
+        <h3>4. Inflation, Interest & Investing</h3>
+        <p>Understand how inflation affects cash purchasing power over time and how long-term planning works.</p>
       </article>
     </section>
 
     <section class="feature-card">
       <span class="badge orange">External Video Resources (3 Curated Links)</span>
-      <h3>Continue Watching on External Platforms</h3>
-      <p>Explore these three recommended external finance lessons to deepen your understanding:</p>
+      <h2>Continue Watching on External Platforms</h2>
+      <p>Explore these three recommended external finance resources to deepen your understanding:</p>
       <ul class="external-links-list">
-        <li><strong>External Video 1:</strong> <a href="https://www.youtube.com/results?search_query=BSP+Financial+Education+Budgeting+and+Saving" target="_blank" rel="noopener noreferrer">Bangko Sentral ng Pilipinas — Budgeting &amp; Smart Saving Videos</a></li>
-        <li><strong>External Video 2:</strong> <a href="https://www.youtube.com/results?search_query=Chinkee+Tan+Paano+Makaipon+at+Makaiwas+sa+Utang" target="_blank" rel="noopener noreferrer">Iponaryo Financial Literacy — Avoiding Debt &amp; Building an Emergency Fund</a></li>
-        <li><strong>External Video 3:</strong> <a href="https://www.youtube.com/results?search_query=Khan+Academy+Inflation+and+Compound+Interest+Explained" target="_blank" rel="noopener noreferrer">Khan Academy — Inflation &amp; Compound Interest Explained</a></li>
+        <li><strong>External Resource 1:</strong> <a href="https://www.bsp.gov.ph/Pages/InclusiveFinance/FinancialInclusion_FinancialEducation.aspx" target="_blank" rel="noopener noreferrer">Bangko Sentral ng Pilipinas — Financial Education Materials</a></li>
+        <li><strong>External Resource 2:</strong> <a href="https://www.investopedia.com/terms/i/inflation.asp" target="_blank" rel="noopener noreferrer">Investopedia — Inflation Explained</a></li>
+        <li><strong>External Resource 3:</strong> <a href="https://www.investor.gov/introduction-investing/investing-basics/how-compound-interest-works" target="_blank" rel="noopener noreferrer">Investor.gov — How Compound Interest Works</a></li>
       </ul>
+    </section>
+
+    <section id="help-faq" class="feature-card">
+      <span class="badge orange">Help & FAQ</span>
+      <h2>Frequently Asked Questions & Support</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Which module should I watch first?</summary>
+          <p>Start with Module 01 (Needs vs. Wants) and Module 02 (Budgeting Basics), then move into emergency funds and inflation.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What if a video takes time to load on a slower connection?</summary>
+          <p>Videos use <code>preload="metadata"</code> so the page loads quickly; give the player a moment to buffer or use a stable connection.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How can I check what I learned after watching?</summary>
+          <p>Head over to the <a href="quiz.html">Financial Quiz</a> page to test yourself with scenario questions.</p>
+        </details>
+      </div>
+      <div class="faq-contact-box">
+        <strong>Text & Email Support:</strong> Email <strong>brainmoney.support@example.edu.ph</strong> or text/SMS <strong>+63 900 000 0000</strong>.
+      </div>
     </section>
   </main>
 
@@ -103,13 +125,14 @@
     <div class="footer-inner">
       <div class="footer-brand">Brain<span>Money</span> — Financial Literacy Hub</div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
+        <a href="../index.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="budget.html">Budget Planner</a>
         <a href="learn.html">Learn Finance</a>
         <a href="quiz.html">Quiz</a>
+        <a href="#help-faq">Help & FAQ</a>
       </div>
-      <p class="footer-copy">&copy; 2026 BrainMoney. All rights reserved.</p>
+      <p class="footer-copy">© 2026 BrainMoney. All rights reserved.</p>
     </div>
   </footer>
 </body>

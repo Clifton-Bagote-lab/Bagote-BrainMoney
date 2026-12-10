@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BrainMoney - Home | Think Smart. Spend Wisely. Save Better.</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
   <header class="site-header">
-    <a href="home.html" class="brand-link">
+    <a href="index.html" class="brand-link">
       <div class="brand-logo-icon" aria-hidden="true">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="9"></circle>
@@ -22,60 +22,186 @@
         <p class="tagline">Think Smart. Spend Wisely. Save Better.</p>
       </div>
     </a>
-    <nav class="nav-menu">
-      <a href="index.html" class="nav-btn active">Home</a>
-      <a href="about.html" class="nav-btn">About Us</a>
-      <a href="budget.html" class="nav-btn">Budget Planner</a>
-      <a href="expense.html" class="nav-btn">Expense Tracker</a>
-      <a href="learn.html" class="nav-btn">Learn Finance</a>
-      <a href="savings.html" class="nav-btn">Savings Tracker</a>
-      <a href="debt.html" class="nav-btn">Debt Management</a>
-      <a href="tips.html" class="nav-btn">Financial Tips</a>
-      <a href="quiz.html" class="nav-btn">Financial Quiz</a>
+    <nav class="nav-menu" aria-label="Primary Navigation">
+      <a href="index.html" class="nav-btn active" aria-current="page">Home</a>
+      <a href="pages/about.html" class="nav-btn">About Us</a>
+      <a href="pages/budget.html" class="nav-btn">Budget Planner</a>
+      <a href="pages/expense.html" class="nav-btn">Expense Tracker</a>
+      <a href="pages/learn.html" class="nav-btn">Learn Finance</a>
+      <a href="pages/savings.html" class="nav-btn">Savings Tracker</a>
+      <a href="pages/debt.html" class="nav-btn">Debt Management</a>
+      <a href="pages/tips.html" class="nav-btn">Financial Tips</a>
+      <a href="pages/quiz.html" class="nav-btn">Financial Quiz</a>
     </nav>
   </header>
 
-  <main class="content-area">
+  <main id="top-workspace" class="content-area">
     <section class="banner-card">
-      <p class="subhead">Page Purpose: Your Starting Hub for Financial Literacy</p>
-      <h2 class="main-title">Take Control of Your Financial Future</h2>
+      <p class="subhead">Free Financial Literacy Hub for Students & Everyday Earners</p>
+      <h2 class="main-title">Build Smarter Peso Habits Without Guesswork</h2>
+      <p class="hero-summary">
+        Learn practical budgeting, spot daily spending leaks, grow an emergency fund, and test your money decisions using clear Philippine peso examples.
+      </p>
     </section>
 
     <section class="info-card">
       <p>
-        Welcome to <strong>BrainMoney</strong>! Whether you want to track your daily expenses, plan a monthly budget in Philippine pesos, watch video lessons, or test your financial IQ, explore our modules or visit the <a href="https://www.bsp.gov.ph/Pages/InclusiveFinance/FinancialInclusion_FinancialEducation.aspx" target="_blank" rel="noopener noreferrer">BSP Financial Education Portal</a> for national resources.
+        Welcome to <strong>BrainMoney</strong>! Start with structured video lessons, plan your allowance or salary with the 50/30/20 rule, or explore national financial education guidance at the <a href="https://www.bsp.gov.ph/Pages/InclusiveFinance/FinancialInclusion_FinancialEducation.aspx" target="_blank" rel="noopener noreferrer">BSP Financial Education Portal</a> and <a href="https://www.sec.gov.ph/investors-education-and-information/" target="_blank" rel="noopener noreferrer">SEC Investor Education</a>.
       </p>
     </section>
 
     <section class="grid-3">
-      <div class="feature-card">
+      <article class="feature-card">
         <div class="themed-img-box">
-          <img src="learn.JPG" alt="Student watching financial literacy lessons">
+          <img src="images/learn.jpg" alt="Student studying financial literacy modules on a laptop">
         </div>
         <span class="badge orange">Step 1: Learn</span>
         <h3>Watch Video Lessons</h3>
-        <p>Start with bite-sized lessons on budgeting, inflation, needs vs. wants, and saving strategies.</p>
-        <a href="learn.html" class="btn-primary">Go to Learn Finance</a>
-      </div>
+        <p>Start with practical lessons on needs vs. wants, budgeting, emergency funds, and inflation.</p>
+        <a href="pages/learn.html" class="btn-primary">Start Learning Now</a>
+      </article>
 
-      <div class="feature-card">
+      <article class="feature-card">
         <div class="themed-img-box">
-          <img src="money tracking.webp" alt="Planning monthly Philippine peso budget">
+          <img src="images/money-tracking.webp" alt="Planning a monthly Philippine peso budget and expenses">
         </div>
-        <span class="badge orange">Step 2: Plan &amp; Track</span>
+        <span class="badge orange">Step 2: Plan & Track</span>
         <h3>Organize Your Pesos</h3>
-        <p>Allocate your income using the 50/30/20 rule and spot daily spending leaks before they grow.</p>
-        <a href="budget.html" class="btn-primary">Open Budget Planner</a>
-      </div>
+        <p>Divide your income using the 50/30/20 method and catch small daily spending leaks early.</p>
+        <a href="pages/budget.html" class="btn-primary">Open Budget Planner</a>
+      </article>
 
-      <div class="feature-card">
+      <article class="feature-card">
         <div class="themed-img-box">
-          <img src="test.jpg" alt="Testing financial knowledge quiz">
+          <img src="images/test.jpg" alt="Reviewing financial quiz questions and explanations">
         </div>
         <span class="badge orange">Step 3: Test</span>
         <h3>Check Your Financial IQ</h3>
-        <p>Challenge yourself with practical money scenarios and review instant explanations.</p>
-        <a href="quiz.html" class="btn-primary">Take Financial Quiz</a>
+        <p>Answer real-life peso scenarios and review clear explanations for every choice.</p>
+        <a href="pages/quiz.html" class="btn-primary">Take Financial Quiz</a>
+      </article>
+    </section>
+
+    <section class="feature-card">
+      <span class="badge orange">Step-by-Step Starter Checklist</span>
+      <h2>Your First Week With BrainMoney</h2>
+      <div class="multi-col-guide">
+        <p>Follow these four calm, realistic steps at your own pace—no quick-rich promises or pressure tactics:</p>
+        <ol class="checklist-items">
+          <li><strong>List your monthly cash inflow:</strong> Add up your allowance, part-time pay, or freelance earnings in PHP (₱).</li>
+          <li><strong>Separate needs, wants, and savings:</strong> Aim for 50% needs, 30% wants, and 20% savings/debt payoff.</li>
+          <li><strong>Log daily expenses for 7 days:</strong> Record fares, food, load, and impulse snacks to spot leaks.</li>
+          <li><strong>Set one starter savings target:</strong> Pick a realistic goal like ₱5,000 for emergencies.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="feature-card">
+      <span class="badge orange">Data Visualization</span>
+      <h2>Sample ₱15,000 Monthly Budget Allocation (50/30/20 Rule)</h2>
+      <div class="chart-box">
+        <p><strong>Chart Title:</strong> Monthly Peso Allocation by Category (PHP ₱, Total = ₱15,000) | <strong>Axes:</strong> X-Axis: Allocation Share (0%–100%) & Peso Amount (₱) — Y-Axis: Budget Category | <strong>Source:</strong> BrainMoney 50/30/20 Reference Model</p>
+        <img src="images/money-tracking.webp" alt="Chart and visual overview showing 50 percent needs at 7,500 pesos, 30 percent wants at 4,500 pesos, and 20 percent savings at 3,000 pesos on a 15,000 peso budget" class="themed-img-box">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Budget Category</th>
+              <th>Recommended Share (%)</th>
+              <th>Sample Amount (₱)</th>
+              <th>Typical Examples</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Needs</td>
+              <td>50%</td>
+              <td>₱7,500</td>
+              <td>Commute fare, meals, utilities, school/data essentials</td>
+            </tr>
+            <tr>
+              <td>Wants</td>
+              <td>30%</td>
+              <td>₱4,500</td>
+              <td>Snacks, dining out, entertainment, non-essential shopping</td>
+            </tr>
+            <tr>
+              <td>Savings & Debt Payoff</td>
+              <td>20%</td>
+              <td>₱3,000</td>
+              <td>Emergency fund, savings goal, extra principal payment</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="chart-caption">Table data matches the 50/30/20 allocation breakdown across Needs (₱7,500), Wants (₱4,500), and Savings (₱3,000) for a ₱15,000 monthly budget.</p>
+      </div>
+    </section>
+
+    <section class="feature-card">
+      <span class="badge orange">Goal & Feedback Form</span>
+      <h2>Set a Personal Savings Goal or Send Study Feedback</h2>
+      <p>Fill out the form below to outline a starter goal or share what topic you want explained next.</p>
+      <form class="planner-form" action="#top-workspace" method="get">
+        <div class="form-group">
+          <label for="learner-name">Full Name *</label>
+          <input type="text" id="learner-name" name="learner-name" required minlength="2" placeholder="e.g., Clifton Bagote">
+          <span class="form-hint">Enter at least 2 characters.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="learner-email">Email Address *</label>
+          <input type="email" id="learner-email" name="learner-email" required placeholder="name@example.com">
+          <span class="form-hint">Use a valid email format (e.g., student@domain.com).</span>
+        </div>
+
+        <div class="form-group">
+          <label for="monthly-target">Monthly Savings Target (₱) *</label>
+          <input type="number" id="monthly-target" name="monthly-target" required min="50" max="1000000" step="50" placeholder="e.g., 1500">
+          <span class="form-hint">Minimum ₱50 up to ₱1,000,000.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="focus-topic">Primary Focus Area *</label>
+          <select id="focus-topic" name="focus-topic" required>
+            <option value="">Select a topic</option>
+            <option value="budgeting">50/30/20 Budget Planning</option>
+            <option value="expense-tracking">Daily Expense Tracking</option>
+            <option value="emergency-fund">Emergency Fund Building</option>
+            <option value="debt-management">Responsible Borrowing & Debt</option>
+          </select>
+          <span class="form-hint">Choose the area you want to prioritize first.</span>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="goal-notes">Goal Note or Question</label>
+          <textarea id="goal-notes" name="goal-notes" rows="3" minlength="5" placeholder="Optional: share your target date or a budgeting question..."></textarea>
+          <span class="form-hint">If filled out, enter at least 5 characters.</span>
+        </div>
+
+        <div class="form-group full-width">
+          <button type="submit" class="btn-primary">Save Goal Preference</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="help-faq" class="feature-card">
+      <span class="badge orange">Help & FAQ</span>
+      <h2>Frequently Asked Questions & Support</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Do I need a large allowance or salary to start budgeting?</summary>
+          <p>No. Even small weekly allowances or side earnings benefit from separating essential needs, wants, and a small savings habit early.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How much should I keep in an emergency fund first?</summary>
+          <p>Start with an achievable milestone—such as ₱5,000—before building toward multi-month essential expenses.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is BrainMoney offering financial or investment advice?</summary>
+          <p>BrainMoney provides educational financial literacy guides and examples for learning purposes; always verify official rules and institutions directly.</p>
+        </details>
+      </div>
+      <div class="faq-contact-box">
+        <strong>Text & Email Support:</strong> Contact BrainMoney Student Support via email at <strong>brainmoney.support@.edu.ph</strong> or text/SMS inquiry line at <strong>+63 993 688 7387</strong>.
       </div>
     </section>
   </main>
@@ -84,13 +210,14 @@
     <div class="footer-inner">
       <div class="footer-brand">Brain<span>Money</span> — Financial Literacy Hub</div>
       <div class="footer-links">
-        <a href="home.html">Home</a>
-        <a href="about.html">About Us</a>
-        <a href="budget.html">Budget Planner</a>
-        <a href="learn.html">Learn Finance</a>
-        <a href="quiz.html">Quiz</a>
+        <a href="index.html">Home</a>
+        <a href="pages/about.html">About Us</a>
+        <a href="pages/budget.html">Budget Planner</a>
+        <a href="pages/learn.html">Learn Finance</a>
+        <a href="pages/quiz.html">Quiz</a>
+        <a href="#help-faq">Help & FAQ</a>
       </div>
-      <p class="footer-copy">&copy; 2026 BrainMoney. All rights reserved.</p>
+      <p class="footer-copy">© 2026 BrainMoney. All rights reserved.</p>
     </div>
   </footer>
 </body>

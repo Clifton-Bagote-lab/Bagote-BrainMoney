@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BrainMoney - Financial Quiz Knowledge</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
   <header class="site-header">
-    <a href="home.html" class="brand-link">
+    <a href="../index.html" class="brand-link">
       <div class="brand-logo-icon" aria-hidden="true">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="9"></circle>
@@ -22,8 +22,8 @@
         <p class="tagline">Think Smart. Spend Wisely. Save Better.</p>
       </div>
     </a>
-    <nav class="nav-menu">
-      <a href="index.html" class="nav-btn">Home</a>
+    <nav class="nav-menu" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-btn">Home</a>
       <a href="about.html" class="nav-btn">About Us</a>
       <a href="budget.html" class="nav-btn">Budget Planner</a>
       <a href="expense.html" class="nav-btn">Expense Tracker</a>
@@ -31,11 +31,11 @@
       <a href="savings.html" class="nav-btn">Savings Tracker</a>
       <a href="debt.html" class="nav-btn">Debt Management</a>
       <a href="tips.html" class="nav-btn">Financial Tips</a>
-      <a href="quiz.html" class="nav-btn active">Financial Quiz</a>
+      <a href="quiz.html" class="nav-btn active" aria-current="page">Financial Quiz</a>
     </nav>
   </header>
 
-  <main class="content-area">
+  <main id="top-workspace" class="content-area">
     <section class="banner-card">
       <p class="subhead">Page Purpose: Interactive Financial Literacy Self-Check</p>
       <h2 class="main-title">Financial Quiz Knowledge</h2>
@@ -49,9 +49,9 @@
       </p>
     </section>
 
-    <section class="quiz-item">
+    <article class="quiz-item">
       <span class="badge orange">Question 1</span>
-      <h3>According to the 50/30/20 budgeting rule, what percentage should go toward savings and debt repayment?</h3>
+      <h2>According to the 50/30/20 budgeting rule, what percentage should go toward savings and debt repayment?</h2>
       <div class="quiz-options">
         <div class="quiz-option">A) 10%</div>
         <div class="quiz-option">B) 20%</div>
@@ -62,11 +62,11 @@
         <summary>Click to Check Answer</summary>
         <p>Correct Answer: B) 20% — 50% goes to needs, 30% to wants, and 20% to savings.</p>
       </details>
-    </section>
+    </article>
 
-    <section class="quiz-item">
+    <article class="quiz-item">
       <span class="badge orange">Question 2</span>
-      <h3>What is the primary purpose of an emergency fund?</h3>
+      <h2>What is the primary purpose of an emergency fund?</h2>
       <div class="quiz-options">
         <div class="quiz-option">A) Buying sale items online</div>
         <div class="quiz-option">B) Covering unexpected medical or urgent expenses</div>
@@ -77,11 +77,11 @@
         <summary>Click to Check Answer</summary>
         <p>Correct Answer: B) An emergency fund protects you from going into debt when sudden expenses happen.</p>
       </details>
-    </section>
+    </article>
 
-    <section class="quiz-item">
+    <article class="quiz-item">
       <span class="badge orange">Question 3</span>
-      <h3>If inflation rises faster than the interest rate on your cash savings, what happens to your purchasing power?</h3>
+      <h2>If inflation rises faster than the interest rate on your cash savings, what happens to your purchasing power?</h2>
       <div class="quiz-options">
         <div class="quiz-option">A) It increases</div>
         <div class="quiz-option">B) It stays exactly the same</div>
@@ -92,6 +92,28 @@
         <summary>Click to Check Answer</summary>
         <p>Correct Answer: C) It decreases — the same amount of money buys fewer goods as prices rise.</p>
       </details>
+    </article>
+
+    <section id="help-faq" class="feature-card">
+      <span class="badge orange">Help & FAQ</span>
+      <h2>Frequently Asked Questions & Support</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How do I view the explanation for each quiz question?</summary>
+          <p>Select "Click to Check Answer" below any question to expand the answer and rationale.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where can I review the concepts behind these questions?</summary>
+          <p>Revisit <a href="learn.html">Learn Finance</a>, <a href="budget.html">Budget Planner</a>, or <a href="savings.html">Savings Tracker</a>.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I submit feedback on a quiz question?</summary>
+          <p>Yes—reach out using the text or email contact details listed below.</p>
+        </details>
+      </div>
+      <div class="faq-contact-box">
+        <strong>Text & Email Support:</strong> Email <strong>brainmoney.support@example.edu.ph</strong> or text/SMS <strong>+63 900 000 0000</strong>.
+      </div>
     </section>
   </main>
 
@@ -99,13 +121,14 @@
     <div class="footer-inner">
       <div class="footer-brand">Brain<span>Money</span> — Financial Literacy Hub</div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
+        <a href="../index.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="budget.html">Budget Planner</a>
         <a href="learn.html">Learn Finance</a>
         <a href="quiz.html">Quiz</a>
+        <a href="#help-faq">Help & FAQ</a>
       </div>
-      <p class="footer-copy">&copy; 2026 BrainMoney. All rights reserved.</p>
+      <p class="footer-copy">© 2026 BrainMoney. All rights reserved.</p>
     </div>
   </footer>
 </body>

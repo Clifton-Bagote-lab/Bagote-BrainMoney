@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BrainMoney - Financial Tips</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
   <header class="site-header">
-    <a href="home.html" class="brand-link">
+    <a href="../index.html" class="brand-link">
       <div class="brand-logo-icon" aria-hidden="true">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="9"></circle>
@@ -22,22 +22,22 @@
         <p class="tagline">Think Smart. Spend Wisely. Save Better.</p>
       </div>
     </a>
-    <nav class="nav-menu">
-      <a href="index.html" class="nav-btn">Home</a>
+    <nav class="nav-menu" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-btn">Home</a>
       <a href="about.html" class="nav-btn">About Us</a>
       <a href="budget.html" class="nav-btn">Budget Planner</a>
       <a href="expense.html" class="nav-btn">Expense Tracker</a>
       <a href="learn.html" class="nav-btn">Learn Finance</a>
       <a href="savings.html" class="nav-btn">Savings Tracker</a>
       <a href="debt.html" class="nav-btn">Debt Management</a>
-      <a href="tips.html" class="nav-btn active">Financial Tips</a>
+      <a href="tips.html" class="nav-btn active" aria-current="page">Financial Tips</a>
       <a href="quiz.html" class="nav-btn">Financial Quiz</a>
     </nav>
   </header>
 
-  <main class="content-area">
+  <main id="top-workspace" class="content-area">
     <section class="banner-card">
-      <p class="subhead">Page Purpose: Practical Everyday Saving &amp; Anti-Scam Habits</p>
+      <p class="subhead">Page Purpose: Practical Everyday Saving & Anti-Scam Habits</p>
       <h2 class="main-title">Financial Tips</h2>
       <p class="quote">"Small daily improvements over time lead to stunning results."</p>
       <p class="author">- Robin Sharma</p>
@@ -50,58 +50,80 @@
     </section>
 
     <section class="grid-3">
-      <div class="feature-card">
+      <article class="feature-card">
         <div class="themed-img-box">
-          <img src="law.jpg" alt="Mindful shopping and 48-hour waiting rule">
+          <img src="../images/law.jpg" alt="Pausing before an online purchase to apply a waiting rule">
         </div>
         <span class="badge orange">Tip #1</span>
         <h3>The 48-Hour Rule</h3>
-        <p>Wait 48 hours before checking out any online shopping cart. Most impulse cravings disappear after two days.</p>
-      </div>
+        <p>Wait 48 hours before checking out any online shopping cart. Most impulse cravings fade after two days.</p>
+      </article>
 
-      <div class="feature-card">
+      <article class="feature-card">
         <div class="themed-img-box">
-          <img src="separate.webp" alt="Separating wallets and savings accounts">
+          <img src="../images/separate.webp" alt="Separating spending cash from savings accounts">
         </div>
         <span class="badge orange">Tip #2</span>
         <h3>Separate Your Wallets</h3>
-        <p>Keep your savings in a different e-wallet or bank account from your daily spending cash so you are not tempted to touch it.</p>
-      </div>
+        <p>Keep your savings in a separate account from your daily spending cash so you are not tempted to touch it.</p>
+      </article>
 
-      <div class="feature-card">
+      <article class="feature-card">
         <div class="themed-img-box">
-          <img src="reusable water.jpg" alt="Packing lunch and saving daily allowance">
+          <img src="../images/reusable-water.jpg" alt="Reusable water bottle for cutting daily drink costs">
         </div>
         <span class="badge orange">Tip #3</span>
-        <h3>Pack Baon &amp; Water</h3>
-        <p>Bringing a reusable water bottle and packed lunch even three days a week can save ₱1,000+ every month.</p>
-      </div>
+        <h3>Pack Baon & Water</h3>
+        <p>Bringing a reusable water bottle and packed lunch even a few days a week can cut daily food and drink costs.</p>
+      </article>
 
-      <div class="feature-card">
+      <article class="feature-card">
         <div class="themed-img-box">
-          <img src="track peso.jpg" alt="Packing lunch and saving daily allowance">
+          <img src="../images/track-peso.jpg" alt="Writing down daily peso expenses in a planner or log">
         </div>
         <span class="badge orange">Tip #4</span>
         <h3>Track Every Peso</h3>
-        <p>Write down every expense—even ₱15 jeepney fares—at the end of each day so you stay aware of where your money goes.</p>
-      </div>
+        <p>Record daily fares, snacks, and load at the end of each day so you know exactly where your money goes.</p>
+      </article>
 
-      <div class="feature-card">
+      <article class="feature-card">
         <div class="themed-img-box">
-          <img src="save first.jpg" alt="Packing lunch and saving daily allowance">
+          <img src="../images/save-first.jpg" alt="Setting aside savings first when receiving allowance or extra money">
         </div>
         <span class="badge orange">Tip #5</span>
         <h3>Save Windfalls First</h3>
-        <p>Whenever you receive extra allowance, gifts, or bonuses, immediately save at least 50% before spending the rest.</p>
-      </div>
+        <p>Whenever you receive extra allowance, gifts, or bonuses, set aside your savings portion before spending the rest.</p>
+      </article>
 
-      <div class="feature-card">
+      <article class="feature-card">
         <div class="themed-img-box">
-          <img src="beware.jpg" alt="Digital security and scam awareness">
+          <img src="../images/beware.jpg" alt="Protecting accounts and avoiding online financial scams">
         </div>
         <span class="badge orange">Tip #6</span>
         <h3>Beware of Scams</h3>
-        <p>Never share your OTP, PIN, or password, and avoid investments promising guaranteed overnight profits.</p>
+        <p>Never share your OTP, PIN, or password, and stay cautious of schemes claiming guaranteed fast returns.</p>
+      </article>
+    </section>
+
+    <section id="help-faq" class="feature-card">
+      <span class="badge orange">Help & FAQ</span>
+      <h2>Frequently Asked Questions & Support</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Which tip should I try first this week?</summary>
+          <p>Start with the 48-Hour Rule on non-essential online carts and daily expense tracking on the <a href="expense.html">Expense Tracker</a> page.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How can I spot phishing or account scams?</summary>
+          <p>Never click suspicious links claiming urgent account lockouts or share one-time passwords (OTPs) with anyone.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where can I test my financial decision-making?</summary>
+          <p>Try the scenario questions on the <a href="quiz.html">Financial Quiz</a> page.</p>
+        </details>
+      </div>
+      <div class="faq-contact-box">
+        <strong>Text & Email Support:</strong> Email <strong>brainmoney.support@example.edu.ph</strong> or text/SMS <strong>+63 900 000 0000</strong>.
       </div>
     </section>
   </main>
@@ -110,13 +132,14 @@
     <div class="footer-inner">
       <div class="footer-brand">Brain<span>Money</span> — Financial Literacy Hub</div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
+        <a href="../index.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="budget.html">Budget Planner</a>
         <a href="learn.html">Learn Finance</a>
         <a href="quiz.html">Quiz</a>
+        <a href="#help-faq">Help & FAQ</a>
       </div>
-      <p class="footer-copy">&copy; 2026 BrainMoney. All rights reserved.</p>
+      <p class="footer-copy">© 2026 BrainMoney. All rights reserved.</p>
     </div>
   </footer>
 </body>

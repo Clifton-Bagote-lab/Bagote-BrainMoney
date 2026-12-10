@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BrainMoney - Budget Planner</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
   <header class="site-header">
-    <a href="home.html" class="brand-link">
+    <a href="../index.html" class="brand-link">
       <div class="brand-logo-icon" aria-hidden="true">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="9"></circle>
@@ -22,10 +22,10 @@
         <p class="tagline">Think Smart. Spend Wisely. Save Better.</p>
       </div>
     </a>
-    <nav class="nav-menu">
-      <a href="home.html" class="nav-btn">Home</a>
+    <nav class="nav-menu" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-btn">Home</a>
       <a href="about.html" class="nav-btn">About Us</a>
-      <a href="budget.html" class="nav-btn active">Budget Planner</a>
+      <a href="budget.html" class="nav-btn active" aria-current="page">Budget Planner</a>
       <a href="expense.html" class="nav-btn">Expense Tracker</a>
       <a href="learn.html" class="nav-btn">Learn Finance</a>
       <a href="savings.html" class="nav-btn">Savings Tracker</a>
@@ -35,14 +35,14 @@
     </nav>
   </header>
 
-  <main class="content-area">
+  <main id="top-workspace" class="content-area">
     <div class="split-media-layout">
       <aside class="presenter-video-card">
         <span class="badge orange">Video Walkthrough</span>
         <div class="presenter-video-frame">
-          <video controls src="budget1.mp4"></video>
+          <video controls preload="metadata" src="../media/budget-1.mp4"></video>
         </div>
-        <h3>Dividing Your Allowance or Salary</h3>
+        <h2>Dividing Your Allowance or Salary</h2>
         <p>Watch how to split ₱15,000 into needs, wants, and savings before spending your first peso.</p>
       </aside>
 
@@ -59,42 +59,65 @@
         </section>
 
         <section class="grid-3">
-          <div class="feature-card">
+          <article class="feature-card">
             <span class="badge orange">50% — Needs</span>
             <h3>Essential Living Costs</h3>
             <p>Food, jeepney/bus fare, rent, utilities, school supplies, and mobile load for classes or work.</p>
             <p><strong>Sample (₱15,000 income):</strong> ₱7,500</p>
-          </div>
+          </article>
 
-          <div class="feature-card">
+          <article class="feature-card">
             <span class="badge orange">30% — Wants</span>
-            <h3>Lifestyle &amp; Leisure</h3>
+            <h3>Lifestyle & Leisure</h3>
             <p>Milk tea, dining out, online shopping, games, movies, and non-essential upgrades.</p>
             <p><strong>Sample (₱15,000 income):</strong> ₱4,500</p>
-          </div>
+          </article>
 
-          <div class="feature-card">
+          <article class="feature-card">
             <span class="badge orange">20% — Savings</span>
-            <h3>Future &amp; Emergency Fund</h3>
+            <h3>Future & Emergency Fund</h3>
             <p>High-yield savings account, emergency buffer, or paying off existing debt faster.</p>
             <p><strong>Sample (₱15,000 income):</strong> ₱3,000</p>
-          </div>
+          </article>
         </section>
       </div>
     </div>
+
+    <section id="help-faq" class="feature-card">
+      <span class="badge orange">Help & FAQ</span>
+      <h2>Frequently Asked Questions & Support</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>What if my needs currently take up more than 50% of my allowance or pay?</summary>
+          <p>Treat 50/30/20 as a guide rather than a rigid rule. Trim non-essential wants first and protect even a small savings amount each cycle.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Should I budget weekly or monthly?</summary>
+          <p>Match your budget cycle to when you receive money—weekly for weekly allowances, or monthly/semi-monthly for salaries.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where can I track daily spending against my plan?</summary>
+          <p>Open the <a href="expense.html">Expense Tracker</a> page to review daily categories and spot spending leaks.</p>
+        </details>
+      </div>
+      <div class="faq-contact-box">
+        <strong>Text & Email Support:</strong> Email <strong>brainmoney.support@example.edu.ph</strong> or text/SMS <strong>+63 900 000 0000</strong>.
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">Brain<span>Money</span> — Financial Literacy Hub</div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
+        <a href="../index.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="budget.html">Budget Planner</a>
         <a href="learn.html">Learn Finance</a>
         <a href="quiz.html">Quiz</a>
+        <a href="#help-faq">Help & FAQ</a>
       </div>
-      <p class="footer-copy">&copy; 2026 BrainMoney. All rights reserved.</p>
+      <p class="footer-copy">© 2026 BrainMoney. All rights reserved.</p>
     </div>
   </footer>
 </body>

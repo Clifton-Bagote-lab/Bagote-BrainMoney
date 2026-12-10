@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BrainMoney - Expense Tracker</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
   <header class="site-header">
-    <a href="home.html" class="brand-link">
+    <a href="../index.html" class="brand-link">
       <div class="brand-logo-icon" aria-hidden="true">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="9"></circle>
@@ -22,11 +22,11 @@
         <p class="tagline">Think Smart. Spend Wisely. Save Better.</p>
       </div>
     </a>
-    <nav class="nav-menu">
-      <a href="index.html" class="nav-btn">Home</a>
+    <nav class="nav-menu" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-btn">Home</a>
       <a href="about.html" class="nav-btn">About Us</a>
       <a href="budget.html" class="nav-btn">Budget Planner</a>
-      <a href="expense.html" class="nav-btn active">Expense Tracker</a>
+      <a href="expense.html" class="nav-btn active" aria-current="page">Expense Tracker</a>
       <a href="learn.html" class="nav-btn">Learn Finance</a>
       <a href="savings.html" class="nav-btn">Savings Tracker</a>
       <a href="debt.html" class="nav-btn">Debt Management</a>
@@ -35,27 +35,27 @@
     </nav>
   </header>
 
-  <main class="content-area">
+  <main id="top-workspace" class="content-area">
     <div class="split-media-layout">
       <aside class="presenter-video-card">
         <span class="badge orange">Video Guide</span>
         <div class="presenter-video-frame">
-          <video controls src="expense tracker.mp4"></video>
+          <video controls preload="metadata" src="../media/expense-tracker.mp4"></video>
         </div>
-        <h3>Catching Small Daily Leaks</h3>
-        <p>See how ₱120 iced coffee runs add up to over ₱3,600 a month if left untracked.</p>
+        <h2>Catching Small Daily Leaks</h2>
+        <p>See how small daily drink or snack expenses add up over a full month when left untracked.</p>
       </aside>
 
       <div class="right-content-stack">
         <section class="banner-card">
-          <p class="subhead">Page Purpose: Daily Spending Log &amp; Leak Detection</p>
+          <p class="subhead">Page Purpose: Daily Spending Log & Leak Detection</p>
           <h2 class="main-title">Expense Tracker</h2>
           <p class="quote">"Beware of little expenses; a small leak will sink a great ship."</p>
           <p class="author">- Benjamin Franklin</p>
         </section>
 
         <section class="info-card">
-          <p>Tracking every peso reveals hidden spending leaks. Compare your logs with your <a href="budget.html">Budget Planner</a> targets or read <a href="https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/" target="_blank" rel="noopener noreferrer">CFPB Spending &amp; Money Habits</a>.</p>
+          <p>Tracking every peso reveals hidden spending leaks. Compare your logs with your <a href="budget.html">Budget Planner</a> targets or read <a href="https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/" target="_blank" rel="noopener noreferrer">CFPB Spending & Money Habits</a>.</p>
         </section>
 
         <section class="feature-card">
@@ -78,14 +78,14 @@
                 <td>₱30.00</td>
               </tr>
               <tr>
-                <td>Carinderia Lunch &amp; Water</td>
+                <td>Carinderia Lunch & Water</td>
                 <td>Food</td>
                 <td>Need</td>
                 <td>₱85.00</td>
               </tr>
               <tr>
                 <td>Iced Coffee / Milk Tea</td>
-                <td>Snacks &amp; Drinks</td>
+                <td>Snacks & Drinks</td>
                 <td>Want (Leak)</td>
                 <td>₱120.00</td>
               </tr>
@@ -100,19 +100,42 @@
         </section>
       </div>
     </div>
+
+    <section id="help-faq" class="feature-card">
+      <span class="badge orange">Help & FAQ</span>
+      <h2>Frequently Asked Questions & Support</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How often should I log my expenses?</summary>
+          <p>Logging once a day—such as in the evening—takes only a couple of minutes and prevents forgotten cash spending.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What counts as a "spending leak"?</summary>
+          <p>Frequent, unplanned small purchases (like daily treats, add-ons, or impulse checkouts) that quietly drain your budget over time.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I turn tracked leaks into savings?</summary>
+          <p>Move even half of a cutback into a goal on the <a href="savings.html">Savings Tracker</a> page.</p>
+        </details>
+      </div>
+      <div class="faq-contact-box">
+        <strong>Text & Email Support:</strong> Email <strong>brainmoney.support@example.edu.ph</strong> or text/SMS <strong>+63 900 000 0000</strong>.
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">Brain<span>Money</span> — Financial Literacy Hub</div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
+        <a href="../index.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="budget.html">Budget Planner</a>
         <a href="learn.html">Learn Finance</a>
         <a href="quiz.html">Quiz</a>
+        <a href="#help-faq">Help & FAQ</a>
       </div>
-      <p class="footer-copy">&copy; 2026 BrainMoney. All rights reserved.</p>
+      <p class="footer-copy">© 2026 BrainMoney. All rights reserved.</p>
     </div>
   </footer>
 </body>

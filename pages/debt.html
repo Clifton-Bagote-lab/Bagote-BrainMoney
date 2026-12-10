@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BrainMoney - Debt Management</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
   <header class="site-header">
-    <a href="home.html" class="brand-link">
+    <a href="../index.html" class="brand-link">
       <div class="brand-logo-icon" aria-hidden="true">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="9"></circle>
@@ -22,33 +22,33 @@
         <p class="tagline">Think Smart. Spend Wisely. Save Better.</p>
       </div>
     </a>
-    <nav class="nav-menu">
-      <a href="index.html" class="nav-btn">Home</a>
+    <nav class="nav-menu" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-btn">Home</a>
       <a href="about.html" class="nav-btn">About Us</a>
       <a href="budget.html" class="nav-btn">Budget Planner</a>
       <a href="expense.html" class="nav-btn">Expense Tracker</a>
       <a href="learn.html" class="nav-btn">Learn Finance</a>
       <a href="savings.html" class="nav-btn">Savings Tracker</a>
-      <a href="debt.html" class="nav-btn active">Debt Management</a>
+      <a href="debt.html" class="nav-btn active" aria-current="page">Debt Management</a>
       <a href="tips.html" class="nav-btn">Financial Tips</a>
       <a href="quiz.html" class="nav-btn">Financial Quiz</a>
     </nav>
   </header>
 
-  <main class="content-area">
+  <main id="top-workspace" class="content-area">
     <div class="split-media-layout">
       <aside class="presenter-video-card">
         <span class="badge orange">Video Explainer</span>
         <div class="presenter-video-frame">
-          <video controls src="debt management.mp4"></video>
+          <video controls preload="metadata" src="../media/debt-management.mp4"></video>
         </div>
-        <h3>Snowball vs. Avalanche Explained</h3>
+        <h2>Snowball vs. Avalanche Explained</h2>
         <p>Learn how to avoid predatory loan apps and choose the best payoff strategy for your situation.</p>
       </aside>
 
       <div class="right-content-stack">
         <section class="banner-card">
-          <p class="subhead">Page Purpose: Responsible Borrowing &amp; Debt Payoff Strategies</p>
+          <p class="subhead">Page Purpose: Responsible Borrowing & Debt Payoff Strategies</p>
           <h2 class="main-title">Debt Management</h2>
           <p class="quote">"Debt is like any other trap, easy enough to get into, but hard enough to get out of."</p>
           <p class="author">- Henry Wheeler Shaw</p>
@@ -59,36 +59,59 @@
         </section>
 
         <section class="grid-2">
-          <div class="feature-card">
+          <article class="feature-card">
             <span class="badge orange">Before Borrowing</span>
             <h3>3 Rules of Responsible Credit</h3>
-            <p><strong>1. Check the Total Interest:</strong> Online loan apps often charge steep daily or monthly fees.</p>
-            <p><strong>2. Never Borrow for Wants:</strong> Avoid Buy-Now-Pay-Later schemes for impulse shopping.</p>
-            <p><strong>3. Keep Debt Below 20%:</strong> Monthly loan payments should never exceed 20% of your income.</p>
-          </div>
+            <p><strong>1. Check the Total Interest:</strong> Review total repayment cost, processing fees, and late penalties before signing.</p>
+            <p><strong>2. Avoid Impulse Borrowing:</strong> Do not take short-term credit for non-essential wants.</p>
+            <p><strong>3. Keep Payments Manageable:</strong> Ensure monthly obligations fit comfortably inside your budget.</p>
+          </article>
 
-          <div class="feature-card">
+          <article class="feature-card">
             <span class="badge orange">Payoff Methods</span>
             <h3>Snowball vs. Avalanche</h3>
-            <p><strong>Debt Snowball:</strong> Pay off your smallest balance first for quick motivation, then roll that payment into the next debt.</p>
-            <p><strong>Debt Avalanche:</strong> Pay off the loan with the highest interest rate first to save the most money overall.</p>
-          </div>
+            <p><strong>Debt Snowball:</strong> Pay off your smallest balance first for early momentum, then roll that payment into the next balance.</p>
+            <p><strong>Debt Avalanche:</strong> Target the highest-interest balance first to reduce total interest paid over time.</p>
+          </article>
         </section>
       </div>
     </div>
+
+    <section id="help-faq" class="feature-card">
+      <span class="badge orange">Help & FAQ</span>
+      <h2>Frequently Asked Questions & Support</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Which debt payoff method is better—Snowball or Avalanche?</summary>
+          <p>Avalanche saves more on interest mathematically, while Snowball helps build consistency through quick wins. Pick the method you can stick with.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How can I verify if a lender is legitimate in the Philippines?</summary>
+          <p>Check official regulatory registries such as the Securities and Exchange Commission (SEC) or Bangko Sentral ng Pilipinas (BSP) resources.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I prevent future emergency borrowing?</summary>
+          <p>Gradually build a dedicated emergency fund on the <a href="savings.html">Savings Tracker</a> page.</p>
+        </details>
+      </div>
+      <div class="faq-contact-box">
+        <strong>Text & Email Support:</strong> Email <strong>brainmoney.support@example.edu.ph</strong> or text/SMS <strong>+63 900 000 0000</strong>.
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">Brain<span>Money</span> — Financial Literacy Hub</div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
+        <a href="../index.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="budget.html">Budget Planner</a>
         <a href="learn.html">Learn Finance</a>
         <a href="quiz.html">Quiz</a>
+        <a href="#help-faq">Help & FAQ</a>
       </div>
-      <p class="footer-copy">&copy; 2026 BrainMoney. All rights reserved.</p>
+      <p class="footer-copy">© 2026 BrainMoney. All rights reserved.</p>
     </div>
   </footer>
 </body>

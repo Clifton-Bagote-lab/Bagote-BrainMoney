@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BrainMoney - About Us</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../css/style.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
   <header class="site-header">
-    <a href="home.html" class="brand-link">
+    <a href="../index.html" class="brand-link">
       <div class="brand-logo-icon" aria-hidden="true">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="9"></circle>
@@ -22,9 +22,9 @@
         <p class="tagline">Think Smart. Spend Wisely. Save Better.</p>
       </div>
     </a>
-    <nav class="nav-menu">
-      <a href="index.html" class="nav-btn">Home</a>
-      <a href="about.html" class="nav-btn active">About Us</a>
+    <nav class="nav-menu" aria-label="Primary Navigation">
+      <a href="../index.html" class="nav-btn">Home</a>
+      <a href="about.html" class="nav-btn active" aria-current="page">About Us</a>
       <a href="budget.html" class="nav-btn">Budget Planner</a>
       <a href="expense.html" class="nav-btn">Expense Tracker</a>
       <a href="learn.html" class="nav-btn">Learn Finance</a>
@@ -35,60 +35,83 @@
     </nav>
   </header>
 
-  <main class="content-area">
+  <main id="top-workspace" class="content-area">
     <div class="split-media-layout">
       <aside class="presenter-video-card">
         <span class="badge orange">Creator Introduction</span>
         <div class="presenter-video-frame">
-          <video controls src="about1.mp4"></video>
+          <video controls preload="metadata" src="../media/about-1.mp4"></video>
         </div>
-        <h3>Why Financial Literacy Matters</h3>
+        <h2>Why Financial Literacy Matters</h2>
         <p>Watch a quick introduction on how BrainMoney helps Filipino students and everyday earners build smarter money habits.</p>
       </aside>
 
       <div class="right-content-stack">
         <section class="image-banner-card">
-          <img src="background about.JPG" alt="BrainMoney Community Banner">
+          <img src="../images/background-about.jpg" alt="BrainMoney community banner representing financial growth and planning">
         </section>
 
         <section class="banner-card">
-          <p class="subhead">Page Purpose: Our Story, Mission &amp; Advocacy</p>
+          <p class="subhead">Page Purpose: Our Story, Mission & Advocacy</p>
           <h2 class="main-title">Empowering Smarter Money Habits in the Philippines</h2>
           <p class="quote">"Financial literacy is an essential life skill."</p>
         </section>
 
         <section class="statements-grid">
-          <div class="statement-card">
+          <article class="statement-card">
             <span class="badge orange">Mission</span>
             <h3>Our Purpose</h3>
             <p>Make personal finance simple, visual, and approachable for students and beginners learning how to manage their pesos.</p>
-          </div>
-          <div class="statement-card">
+          </article>
+          <article class="statement-card">
             <span class="badge orange">Challenge</span>
             <h3>The Problem</h3>
-            <p>Many Filipinos struggle with unplanned spending, lack of emergency savings, and high-interest online debt traps.</p>
-          </div>
-          <div class="statement-card">
+            <p>Many learners face unplanned spending, limited emergency savings, and high-interest borrowing risks.</p>
+          </article>
+          <article class="statement-card">
             <span class="badge orange">Vision</span>
             <h3>Our Goal</h3>
             <p>Equip every learner to <a href="learn.html">learn core finance</a>, spend wisely, and follow <a href="https://www.sec.gov.ph/investors-education-and-information/" target="_blank" rel="noopener noreferrer">SEC Investor Education</a> standards.</p>
-          </div>
+          </article>
         </section>
       </div>
     </div>
+
+    <section id="help-faq" class="feature-card">
+      <span class="badge orange">Help & FAQ</span>
+      <h2>Frequently Asked Questions & Support</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Who is BrainMoney designed for?</summary>
+          <p>BrainMoney is created for students, first-time earners, and anyone building practical money habits in Philippine pesos.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where should I start if I am new to budgeting?</summary>
+          <p>Visit the <a href="budget.html">Budget Planner</a> to divide your income using the 50/30/20 guide, then log daily costs in the <a href="expense.html">Expense Tracker</a>.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How can I report a broken link or suggest a topic?</summary>
+          <p>Reach out using the visible text contact details below with the page name and description.</p>
+        </details>
+      </div>
+      <div class="faq-contact-box">
+        <strong>Text & Email Support:</strong> Email <strong>brainmoney.support@example.edu.ph</strong> or text/SMS <strong>+63 900 000 0000</strong>.
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">Brain<span>Money</span> — Financial Literacy Hub</div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
+        <a href="../index.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="budget.html">Budget Planner</a>
         <a href="learn.html">Learn Finance</a>
         <a href="quiz.html">Quiz</a>
+        <a href="#help-faq">Help & FAQ</a>
       </div>
-      <p class="footer-copy">&copy; 2026 BrainMoney. All rights reserved.</p>
+      <p class="footer-copy">© 2026 BrainMoney. All rights reserved.</p>
     </div>
   </footer>
 </body>
