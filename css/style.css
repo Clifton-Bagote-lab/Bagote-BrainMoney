@@ -737,34 +737,6 @@ summary:focus-visible {
   color: #c6ddd0;
 }
 
-.zoom-tip {
-  font-size: 0.8125rem;
-  color: #dceee4;
-  line-height: 1.4;
-}
-
-.zoom-tip kbd {
-  display: inline-block;
-  padding: 1px 6px;
-  font-family: "Poppins", sans-serif;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--text-light);
-  background-color: var(--dark-pill);
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  border-radius: 5px;
-}
-
-.site-header .zoom-tip {
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-
-@media (max-width: 1180px) {
-  .site-header .zoom-tip {
-    display: none;
-  }
-}
 
 /* 07. RESPONSIVE MEDIA QUERIES (360px, 768px, 1366px+) */
 @media (max-width: 900px) {
